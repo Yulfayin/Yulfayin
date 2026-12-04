@@ -6,9 +6,9 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=BD93F9&background=282A36&center=true&vCenter=true&width=600&lines=Learning+to+code+starting+from%3A+2026-06-27" width="300" />
 
 ## GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=Yulfayin&show_icons=true&theme=dracula" width="285" />
+<img src="https://github-readme-stats-extended.vercel.app/api?username=Yulfayin&show_icons=true&theme=dracula" width="285" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yulfayin&show_icons=true&theme=dracula&" width="285" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Yulfayin&locale=en&hide_title=false&hide_border=false&layout=compact&card_width=395&langs_count=999&theme=dracula" width="285" />
+<img src="https://github-readme-stats-extended.vercel.app/api/top-langs?username=Yulfayin&locale=en&hide_title=false&hide_border=false&layout=compact&card_width=395&langs_count=999&theme=dracula" width="285" />
 
 ## Contribution Graph
 <img src="github-snake-dracula.svg" width="300" />
